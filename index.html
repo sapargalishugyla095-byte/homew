@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results Summary Component</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Hanken Grotesk', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: hsl(221, 100%, 96%);
+    }
+
+    .card {
+      display: flex;
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 700px;
+    }
+
+    /* Left side */
+    .left {
+      background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+      color: white;
+      flex: 1;
+      text-align: center;
+      padding: 40px 20px;
+      border-radius: 24px;
+    }
+
+    .left h2 {
+      color: hsl(241, 100%, 89%);
+      margin-bottom: 20px;
+    }
+
+    .circle {
+      background: linear-gradient(hsl(256, 72%, 46%), hsl(241, 72%, 46%));
+      border-radius: 50%;
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .big {
+      font-size: 48px;
+      font-weight: 800;
+    }
+
+    .small {
+      color: hsl(241, 100%, 89%);
+    }
+
+    .left h3 {
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .left p {
+      font-size: 14px;
+      color: hsl(241, 100%, 89%);
+      max-width: 220px;
+      margin: 0 auto;
+    }
+
+    /* Right side */
+    .right {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .right h2 {
+      margin-bottom: 20px;
+      color: hsl(224, 30%, 27%);
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 12px;
+      font-weight: 700;
+    }
+
+    .item img {
+      margin-right: 10px;
+    }
+
+    .score {
+      color: hsl(224, 30%, 27%);
+      font-weight: 800;
+    }
+
+    .score b {
+      color: hsl(241, 100%, 89%);
+      font-weight: 500;
+    }
+
+    /* Colors for summary items */
+    .red { background: hsla(0, 100%, 67%, 0.1); color: hsl(0, 100%, 67%); }
+    .yellow { background: hsla(39, 100%, 56%, 0.1); color: hsl(39, 100%, 56%); }
+    .green { background: hsla(166, 100%, 37%, 0.1); color: hsl(166, 100%, 37%); }
+    .blue { background: hsla(234, 85%, 45%, 0.1); color: hsl(234, 85%, 45%); }
+
+    .continue {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 30px;
+      background: hsl(224, 30%, 27%);
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .continue:hover {
+      background: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="left">
+      <h2>Your Result</h2>
+      <div class="circle">
+        <span class="big">76</span>
+        <span class="small">of 100</span>
+      </div>
+      <h3>Great</h3>
+      <p>You scored higher than 65% of the people who have taken these tests.</p>
+    </div>
+    <div class="right">
+      <h2>Summary</h2>
+      <div class="item red">
+        <img src="images/icon-reaction.svg" alt="">
+        Reaction <span class="score">80 <b>/ 100</b></span>
+      </div>
+      <div class="item yellow">
+        <img src="images/icon-memory.svg" alt="">
+        Memory <span class="score">92 <b>/ 100</b></span>
+      </div>
+      <div class="item green">
+        <img src="images/icon-verbal.svg" alt="">
+        Verbal <span class="score">61 <b>/ 100</b></span>
+        </div>
+      <div class="item blue">
+        <img src="images/icon-visual.svg" alt="">
+        Visual <span class="score">72 <b>/ 100</b></span>
+      </div>
+      <button class="continue">Continue</button>
+    </div>
+  </main>
+</body>
+</html>
